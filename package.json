@@ -1,0 +1,13 @@
+{
+  "name": "zero-dep-llm-cost-breaker-starter",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Minimal zero-dependency Node 18+ ESM starter for LLM token cost estimation and balanced JSON extraction.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  }
+}
